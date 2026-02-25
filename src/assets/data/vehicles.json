@@ -1,0 +1,244 @@
+[
+  {
+    "id": 1,
+    "name": "Zentorno",
+    "brand": "Pegassi",
+    "price": 725000,
+    "category": "Super",
+    "image": "/Zentorno.jpg",
+    "stats": { "speed": 85, "accel": 90, "braking": 30, "traction": 80 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 2,
+    "name": "Turismo R",
+    "brand": "Grotti",
+    "price": 500000,
+    "category": "Super",
+    "image": "/Turismo-R.jpg",
+    "stats": { "speed": 82, "accel": 88, "braking": 40, "traction": 82 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 3,
+    "name": " Taipan",
+    "brand": "Cheval",
+    "price": 1980000,
+    "category": "Super",
+    "image": "/Taipan.jpg",
+    "stats": { "speed": 87, "accel": 88, "braking": 50, "traction": 90 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 4,
+    "name": "Furia",
+    "brand": "Grotti",
+    "price": 2750000,
+    "category": "Super",
+    "image": "/Furia.jpg",
+    "stats": { "speed": 82, "accel": 88, "braking": 40, "traction": 82 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 5,
+    "name": "Cyclone",
+    "brand": "Coil",
+    "price": 1850000,
+    "category": "Super",
+    "image": "/Cyclone.jpg",
+    "stats": { "speed": 85, "accel": 90, "braking": 30, "traction": 80 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 6,
+    "name": "Entity MT",
+    "brand": "Overflod",
+    "price": 1650000,
+    "category": "Super",
+    "image": "/Entity-MT.jpg",
+    "stats": { "speed": 85, "accel": 90, "braking": 30, "traction": 80 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 7,
+    "name": "Entity XF",
+    "brand": "Overflod",
+    "price": 1250000,
+    "category": "Super",
+    "image": "/Entity-XF.jpg",
+    "stats": { "speed": 82, "accel": 88, "braking": 40, "traction": 82 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 8,
+    "name": "Entity XXR",
+    "brand": "Overflod",
+    "price": 1950000,
+    "category": "Super",
+    "image": "/Entity-XXR.jpg",
+    "stats": { "speed": 87, "accel": 88, "braking": 50, "traction": 90 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 9,
+    "name": "Suzume",
+    "brand": "Overflod",
+    "price": 1950000,
+    "category": "Super",
+    "image": "/Suzume.jpg",
+    "stats": { "speed": 87, "accel": 88, "braking": 50, "traction": 90 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 10,
+    "name": "Tyrant",
+    "brand": "Overflod",
+    "price": 1950000,
+    "category": "Super",
+    "image": "/Tyrant.jpg",
+    "stats": { "speed": 87, "accel": 88, "braking": 50, "traction": 90 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 11,
+    "name": "Zeno",
+    "brand": "Overflod",
+    "price": 1950000,
+    "category": "Super",
+    "image": "/Zeno.jpg",
+    "stats": { "speed": 87, "accel": 88, "braking": 50, "traction": 90 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 12,
+    "name": "Ignus",
+    "brand": "Pegassi",
+    "price": 1950000,
+    "category": "Super",
+    "image": "/Ignus.jpg",
+    "stats": { "speed": 87, "accel": 88, "braking": 50, "traction": 90 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 13,
+    "name": "Reaper",
+    "brand": "Pegassi",
+    "price": 1950000,
+    "category": "Super",
+    "image": "/Reaper.jpg",
+    "stats": { "speed": 87, "accel": 88, "braking": 50, "traction": 90 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 14,
+    "name": "Emerus",
+    "brand": "Progen",
+    "price": 1950000,
+    "category": "Super",
+    "image": "/Emerus.jpg",
+    "stats": { "speed": 87, "accel": 88, "braking": 50, "traction": 90 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 15,
+    "name": "Itali GTB",
+    "brand": "Grotti",
+    "price": 1950000,
+    "category": "Super",
+    "image": "/Itali-GTB.jpg",
+    "stats": { "speed": 87, "accel": 88, "braking": 50, "traction": 90 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 16,
+    "name": "Itali GTB Custom",
+    "brand": "Grotti",
+    "price": 1950000,
+    "category": "Super",
+    "image": "/Itali-GTB-Custom.jpg",
+    "stats": { "speed": 87, "accel": 88, "braking": 50, "traction": 90 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 17,
+    "name": "T20",
+    "brand": "Progen",
+    "price": 1950000,
+    "category": "Super",
+    "image": "/T20.jpg",
+    "stats": { "speed": 87, "accel": 88, "braking": 50, "traction": 90 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 18,
+    "name": "Osiris",
+    "brand": "Pegassi",
+    "price": 1950000,
+    "category": "Super",
+    "image": "/Osiris.jpg",
+    "stats": { "speed": 87, "accel": 88, "braking": 50, "traction": 90 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 19,
+    "name": "GP1",
+    "brand": "Progen",
+    "price": 1950000,
+    "category": "Super",
+    "image": "/GP1.jpg",
+    "stats": { "speed": 87, "accel": 88, "braking": 50, "traction": 90 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 20,
+    "name": "X80 Proto",
+    "brand": "Grotti",
+    "price": 1950000,
+    "category": "Super",
+    "image": "/X80-Proto.jpg",
+    "stats": { "speed": 87, "accel": 88, "braking": 50, "traction": 90 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 21,
+    "name": "Zorrusso",
+    "brand": "Pegassi",
+    "price": 1950000,
+    "category": "Super",
+    "image": "/Zorrusso.jpg",
+    "stats": { "speed": 87, "accel": 88, "braking": 50, "traction": 90 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 22,
+    "name": "Voltic",
+    "brand": "Coil",
+    "price": 1500000,
+    "category": "Super",
+    "image": "/Voltic.jpg",
+    "stats": { "speed": 85, "accel": 90, "braking": 30, "traction": 80 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },
+  {
+    "id": 23,
+    "name": "Cyclone II",
+    "brand": "Coil",
+    "price": 1500000,
+    "category": "Super",
+    "image": "/Cyclone-II.jpg",
+    "stats": { "speed": 85, "accel": 90, "braking": 30, "traction": 80 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  },  
+  {
+    "id": 24,
+    "name": "Emperor ETR1",
+    "brand": "Emperor",
+    "price": 1500000,
+    "category": "Super",
+    "image": "/Emperor-ETR1.jpg",
+    "stats": { "speed": 85, "accel": 90, "braking": 30, "traction": 80 },
+    "colors": ["#000000", "#cc0000", "#ffffff", "#0033cc", "#ffcc00"]
+  }
+
+  
+]

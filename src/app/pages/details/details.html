@@ -1,0 +1,65 @@
+<div class="details-container" *ngIf="car">
+  <a routerLink="/" class="back-link">← RETOUR AU CATALOGUE</a>
+
+  <div class="showcase">
+    <div class="image-box" [style.border-bottom-color]="selectedColor">
+      <img [src]="car.image" [alt]="car.name">
+    </div>
+
+    <div class="info-box">
+      <h1 class="title">{{ car!.brand | uppercase }} {{ car!.name | uppercase }}</h1>
+<p class="category">{{ car!.category | uppercase }}</p>
+<p class="price">{{ car!.price | currency:'USD':'symbol':'1.0-0' }}</p>
+
+     <div class="stats-container">
+        <h3>CARACTÉRISTIQUES</h3>
+        
+        <div class="stat-row">
+          <span class="stat-label">Vitesse max</span>
+          <div class="stat-bar"><div class="stat-fill" [style.width.%]="car!.stats.speed"></div></div>
+        </div>
+
+        <div class="stat-row">
+          <span class="stat-label">Accélération</span>
+          <div class="stat-bar"><div class="stat-fill" [style.width.%]="car!.stats.accel"></div></div>
+        </div>
+
+        <div class="stat-row">
+          <span class="stat-label">Freinage</span>
+          <div class="stat-bar"><div class="stat-fill" [style.width.%]="car!.stats.braking"></div></div>
+        </div>
+
+        <div class="stat-row">
+          <span class="stat-label">Adhérence</span>
+          <div class="stat-bar"><div class="stat-fill" [style.width.%]="car!.stats.traction"></div></div>
+        </div>
+      </div>
+
+      <div class="color-picker">
+        <h3>COULEUR</h3>
+        <div class="color-dots">
+          <button *ngFor="let color of car?.colors" 
+                  class="dot" 
+                  [style.background-color]="color"
+                  [class.active]="selectedColor === color"
+                  (click)="changeColor(color)">
+          </button>
+        </div>
+      </div>
+
+      <button *ngIf="!isPurchased" class="order-btn" [style.background-color]="selectedColor" (click)="buyCar()">
+        ACHETER MAINTENANT
+      </button>
+
+      <div *ngIf="isPurchased" class="success-msg">
+        <h2>VENDU !</h2>
+        <a routerLink="/" class="return-btn">Retour au catalogue</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="error-msg" *ngIf="!car">
+  <h2>VÉHICULE INTROUVABLE</h2>
+  <a routerLink="/">Retour à l'accueil</a>
+</div>

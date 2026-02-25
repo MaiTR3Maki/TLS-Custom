@@ -1,0 +1,71 @@
+<div class="legendary-container">
+  
+  <header class="lm-header">
+    <div class="logo-area">
+      <h1>TLS-Custom</h1>
+      <p class="tagline">LUXURY AND PERFORMANCE.</p>
+    </div>
+    <div class="nav-bar">
+      <span>ACCUEIL</span>
+      <span>2 PORTES</span>
+      <span>4 PORTES</span>
+      <span>MOTOS</span>
+      <span>SPÉCIAL</span>
+    </div>
+  </header>
+
+  <main class="lm-content">
+    
+    <div class="controls">
+      <span>TRIER PAR : 
+        <select>
+          <option>PRIX : DÉCROISSANT</option>
+          <option>PRIX : CROISSANT</option>
+        </select>
+      </span>
+    </div>
+
+    <div class="car-grid">
+      <div class="car-card" *ngFor="let car of vehicles">
+        
+        <div class="car-image-container">
+          <img [src]="car.image" [alt]="car.name">
+          <div class="brand-badge">{{ car.brand | uppercase }}</div>
+        </div>
+        
+        <div class="car-info">
+          <h2 class="car-name">{{ car.name | uppercase }}</h2>
+          
+          <div class="price-row">
+            <span class="price-label">PRIX :</span>
+            <span class="price-value">{{ car.price | currency:'USD':'symbol':'1.0-0' }}</span>
+          </div>
+          
+          <div class="stats-container">
+            <div class="stat-row">
+              <span class="stat-label">VITESSE MAX</span>
+              <div class="stat-bar"><div class="stat-fill" [style.width.%]="car.stats.speed"></div></div>
+            </div>
+            <div class="stat-row">
+              <span class="stat-label">ACCÉLÉRATION</span>
+              <div class="stat-bar"><div class="stat-fill" [style.width.%]="car.stats.accel"></div></div>
+            </div>
+            <div class="stat-row">
+              <span class="stat-label">FREINAGE</span>
+              <div class="stat-bar"><div class="stat-fill" [style.width.%]="car.stats.braking"></div></div>
+            </div>
+            <div class="stat-row">
+              <span class="stat-label">TRACTION</span>
+              <div class="stat-bar"><div class="stat-fill" [style.width.%]="car.stats.traction"></div></div>
+            </div>
+          </div>
+
+          <button class="buy-button">ACHETER MAINTENANT</button>
+        </div>
+
+      </div>
+    </div>
+  </main>
+</div>
+
+<router-outlet></router-outlet>
